@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+coverage/
+.env*
+!.env.example
+*.jks
+*.p8
+*.p12
+supabase/.temp/
+supabase/.branches/
+android/
+ios/
+
+.validation/
+*.keystore
+credentials.json

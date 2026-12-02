@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "bubble health",
+    "slug": "bubble-health",
+    "scheme": "bubblehealth",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0D0F0E",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "app.bubblehealth.tracker",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "app.bubblehealth.tracker",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive.png",
+        "backgroundColor": "#18221B"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "0b691375-6613-4bc2-a6c4-c65cb3632e02"
+      }
+    },
+    "owner": "vindi.dev"
+  }
+}

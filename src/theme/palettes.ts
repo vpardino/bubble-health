@@ -1,0 +1,26 @@
+export const dark = {
+  bg: "#0D0F0E",
+  surface: "#191D1A",
+  raised: "#222823",
+  accent: "#BAF779",
+  onAccent: "#11180D",
+  text: "#FFFFFF",
+  muted: "#A7B2AB",
+  line: "#303831",
+  error: "#FF8589",
+  tint: "#2B3926",
+  plate: "#34462C",
+};
+export const light = {
+  bg: "#F6F8F5",
+  surface: "#FFFFFF",
+  raised: "#E9EEE8",
+  accent: "#356D13",
+  onAccent: "#FFFFFF",
+  text: "#151A16",
+  muted: "#525E55",
+  line: "#D9E1D8",
+  error: "#B4232D",
+  tint: "#E2F0D8",
+  plate: "#C0D7AF",
+};
