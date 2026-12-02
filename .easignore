@@ -1,0 +1,16 @@
+node_modules/
+.expo/
+dist/
+.validation/
+coverage/
+.git/
+.env*
+!.env.example
+*.jks
+*.keystore
+*.p8
+*.p12
+credentials.json
+android/
+ios/
+BUBBLE_HEALTH_CODEX_BOOTSTRAP.md

@@ -1,0 +1,442 @@
+[
+  {
+    "id": "10000000-0000-4000-8000-000000000001",
+    "name": "Barbell bench press",
+    "muscle": "Chest",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Lie on the bench with feet planted. Lower the bar under control, then press it back over your shoulders."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000002",
+    "name": "Incline dumbbell press",
+    "muscle": "Chest",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Set the bench to a low incline. From beside your chest, press the handles upward and lower along the same path."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000003",
+    "name": "Dumbbell bench press",
+    "muscle": "Chest",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Hold the bells over your chest with wrists stacked. Bend your elbows until comfortable, then drive both bells up."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000004",
+    "name": "Cable fly",
+    "muscle": "Chest",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Stand between two pulleys with softly bent elbows. Bring your arms together in front, then reopen with control."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000005",
+    "name": "Push-up",
+    "muscle": "Chest",
+    "equipment": "Bodyweight",
+    "load": "bodyweight",
+    "instructions": "Make a straight line from shoulders to heels. Bend your elbows to lower your chest and press the floor away."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000006",
+    "name": "Chest press machine",
+    "muscle": "Chest",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Adjust the seat so the handles meet mid-chest. Keep your back supported while pressing forward."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000007",
+    "name": "Pec deck",
+    "muscle": "Chest",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Set the handles just below shoulder height. Sweep them together without lifting your shoulders."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000008",
+    "name": "Assisted dip",
+    "muscle": "Triceps",
+    "equipment": "Machine",
+    "load": "assisted",
+    "instructions": "Select the assistance and support your knees. Bend the elbows within comfort and press back to the top."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000009",
+    "name": "Overhead press",
+    "muscle": "Shoulders",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Stand tall with the bar near your collarbones. Brace your trunk and press overhead, then lower smoothly."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000010",
+    "name": "Seated shoulder press",
+    "muscle": "Shoulders",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Sit supported and hold the bells beside your shoulders. Press up while keeping your ribs steady."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000011",
+    "name": "Lateral raise",
+    "muscle": "Shoulders",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Start with arms at your sides. Lift outward with soft elbows to a comfortable height, then lower slowly."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000012",
+    "name": "Rear delt fly",
+    "muscle": "Shoulders",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Hinge at the hips and hold the bells below your chest. Open your arms out to the sides without swinging."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000013",
+    "name": "Face pull",
+    "muscle": "Shoulders",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Set a rope attachment near face height. Draw its ends toward your temples while keeping your torso still."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000014",
+    "name": "Front raise",
+    "muscle": "Shoulders",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Lift the bells in front of you with relaxed elbows. Pause near shoulder height and lower without rocking."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000015",
+    "name": "Lat pulldown",
+    "muscle": "Back",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Sit under the thigh pads with a comfortable grip. Pull the bar toward your upper chest and slowly extend your arms."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000016",
+    "name": "Seated cable row",
+    "muscle": "Back",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Place your feet on the platform and sit tall. Pull the handle toward your lower ribs without leaning back."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000017",
+    "name": "Barbell row",
+    "muscle": "Back",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Hinge until the bar hangs below your shoulders. Hold your trunk still while drawing the bar toward your waist."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000018",
+    "name": "Single-arm row",
+    "muscle": "Back",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Support one hand on a bench. Row the bell toward your hip, then extend the working arm slowly."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000019",
+    "name": "Chest-supported row",
+    "muscle": "Back",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Rest your chest against an incline bench. Draw your elbows behind you without lifting off the pad."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000020",
+    "name": "Pull-up",
+    "muscle": "Back",
+    "equipment": "Bodyweight",
+    "load": "bodyweight",
+    "instructions": "Hang from the bar with a comfortable grip. Pull yourself upward and lower without swinging."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000021",
+    "name": "Assisted pull-up",
+    "muscle": "Back",
+    "equipment": "Machine",
+    "load": "assisted",
+    "instructions": "Choose a counterweight and step onto the support. Pull toward the handles, then return to an extended arm position."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000022",
+    "name": "Straight-arm pulldown",
+    "muscle": "Back",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Face a high pulley with elbows slightly bent. Draw the handle down toward your thighs without bending farther."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000023",
+    "name": "Dumbbell shrug",
+    "muscle": "Traps",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Hold the bells at your sides. Elevate both shoulders, pause, then let them lower with control."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000024",
+    "name": "Barbell curl",
+    "muscle": "Biceps",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Stand with elbows near your sides and palms forward. Curl the bar toward your chest without moving your upper arms."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000025",
+    "name": "Hammer curl",
+    "muscle": "Biceps",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Face your palms inward and keep them there. Bend the elbows to lift the bells, then lower steadily."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000026",
+    "name": "Incline curl",
+    "muscle": "Biceps",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Sit back against an incline bench. Let the arms hang and curl from the elbows while the shoulders stay still."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000027",
+    "name": "Cable curl",
+    "muscle": "Biceps",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Face a low pulley holding the attachment with palms up. Curl it toward the chest and control the return."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000028",
+    "name": "Preacher curl",
+    "muscle": "Biceps",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Rest your upper arms on the pad. Bend the elbows and lower the handle through a comfortable range."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000029",
+    "name": "Triceps pushdown",
+    "muscle": "Triceps",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Stand at a high pulley with elbows tucked in. Straighten your arms and let the attachment return slowly."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000030",
+    "name": "Overhead triceps extension",
+    "muscle": "Triceps",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Face away from a high pulley with the rope overhead. Extend your elbows while your upper arms stay steady."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000031",
+    "name": "Close-grip bench press",
+    "muscle": "Triceps",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Use a comfortable narrow grip. Lower the bar toward your chest, then press up keeping wrists over elbows."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000032",
+    "name": "Skull crusher",
+    "muscle": "Triceps",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Lie on a bench with bells above your shoulders. Bend at the elbows to lower beside your head, then extend."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000033",
+    "name": "Back squat",
+    "muscle": "Quads",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Set the bar securely across your upper back. Sit down between your hips and push through the floor to stand."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000034",
+    "name": "Front squat",
+    "muscle": "Quads",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Support the bar across the front of your shoulders. Keep elbows raised as you squat and return to standing."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000035",
+    "name": "Goblet squat",
+    "muscle": "Quads",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Hold one bell near your chest. Bend knees and hips together, then stand while keeping the load close."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000036",
+    "name": "Leg press",
+    "muscle": "Quads",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Place your feet on the platform. Bend the knees within a comfortable range and press without locking them forcefully."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000037",
+    "name": "Leg extension",
+    "muscle": "Quads",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Align the knee with the machine pivot. Lift the shin pad by straightening your legs, then lower slowly."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000038",
+    "name": "Split squat",
+    "muscle": "Quads",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Take a staggered stance holding the bells at your sides. Lower straight down and drive through the front foot."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000039",
+    "name": "Reverse lunge",
+    "muscle": "Glutes",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Step one foot back and bend both knees. Push through the front foot to return to standing."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000040",
+    "name": "Step-up",
+    "muscle": "Glutes",
+    "equipment": "Dumbbells",
+    "load": "weighted",
+    "instructions": "Place your whole working foot on a stable step. Stand up through that foot and step down with control."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000041",
+    "name": "Hip thrust",
+    "muscle": "Glutes",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Rest your upper back on a bench with the padded bar across your hips. Drive the hips upward and lower steadily."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000042",
+    "name": "Glute bridge",
+    "muscle": "Glutes",
+    "equipment": "Bodyweight",
+    "load": "bodyweight",
+    "instructions": "Lie on your back with feet flat. Press through your feet to raise the hips, then lower to the floor."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000043",
+    "name": "Cable kickback",
+    "muscle": "Glutes",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Attach an ankle cuff to a low pulley. Extend the working hip backward while keeping the pelvis steady."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000044",
+    "name": "Romanian deadlift",
+    "muscle": "Hamstrings",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Hold the bar near your thighs with soft knees. Push hips back, keeping the bar close, then stand tall."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000045",
+    "name": "Deadlift",
+    "muscle": "Back",
+    "equipment": "Barbell",
+    "load": "weighted",
+    "instructions": "Set feet beneath the bar and brace before lifting. Keep the bar close as knees and hips straighten together."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000046",
+    "name": "Seated leg curl",
+    "muscle": "Hamstrings",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Adjust the pad so the knees align with the pivot. Pull the heel pad beneath the seat and release slowly."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000047",
+    "name": "Lying leg curl",
+    "muscle": "Hamstrings",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Lie face down with the pad above your heels. Bend the knees without lifting your hips off the bench."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000048",
+    "name": "Standing calf raise",
+    "muscle": "Calves",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Place the balls of your feet on the platform. Rise onto your toes, pause and lower your heels."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000049",
+    "name": "Seated calf raise",
+    "muscle": "Calves",
+    "equipment": "Machine",
+    "load": "weighted",
+    "instructions": "Position the pad above your knees. Raise and lower your heels without bouncing at the bottom."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000050",
+    "name": "Calf raise",
+    "muscle": "Calves",
+    "equipment": "Bodyweight",
+    "load": "bodyweight",
+    "instructions": "Stand beside a support and rise onto the balls of your feet. Pause briefly, then lower your heels."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000051",
+    "name": "Dead bug",
+    "muscle": "Core",
+    "equipment": "Bodyweight",
+    "load": "bodyweight",
+    "instructions": "Lie on your back with arms and knees raised. Extend opposite arm and leg, return, then alternate sides."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000052",
+    "name": "Cable crunch",
+    "muscle": "Core",
+    "equipment": "Cable",
+    "load": "weighted",
+    "instructions": "Kneel beneath a high rope attachment. Curl your ribs toward your pelvis while the hips stay steady."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000053",
+    "name": "Hanging knee raise",
+    "muscle": "Core",
+    "equipment": "Bodyweight",
+    "load": "bodyweight",
+    "instructions": "Hang from a stable bar and bring your knees toward your torso. Lower without letting your body swing."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000054",
+    "name": "Bird dog",
+    "muscle": "Core",
+    "equipment": "Bodyweight",
+    "load": "bodyweight",
+    "instructions": "Start on hands and knees. Reach opposite arm and leg away from each other, then return and alternate."
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000055",
+    "name": "Crunch",
+    "muscle": "Core",
+    "equipment": "Bodyweight",
+    "load": "bodyweight",
+    "instructions": "Lie with your feet planted and knees bent. Lift your shoulder blades by curling your trunk, then lower."
+  }
+]

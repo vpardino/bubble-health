@@ -1,0 +1,22 @@
+project_id = "bubble-health"
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+[db]
+port = 54322
+shadow_port = 54320
+major_version = 15
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+[auth]
+enabled = true
+site_url = "bubblehealth://auth-callback"
+additional_redirect_urls = ["bubblehealth://auth-callback", "bubblehealth://auth-callback?flow=recovery", "http://localhost:8081/auth-callback", "http://localhost:8081/auth-callback?flow=recovery"]
+enable_signup = true
+[auth.email]
+enable_signup = true
+enable_confirmations = true

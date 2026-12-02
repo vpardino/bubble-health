@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Push",
+    "days": [
+      {
+        "name": "Push",
+        "days": [
+          0
+        ],
+        "exercises": [
+          1,
+          9,
+          11,
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Pull",
+    "days": [
+      {
+        "name": "Pull",
+        "days": [
+          2
+        ],
+        "exercises": [
+          15,
+          16,
+          13,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Legs",
+    "days": [
+      {
+        "name": "Legs",
+        "days": [
+          4
+        ],
+        "exercises": [
+          33,
+          44,
+          46,
+          48
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Upper",
+    "days": [
+      {
+        "name": "Upper",
+        "days": [
+          0,
+          3
+        ],
+        "exercises": [
+          1,
+          15,
+          10,
+          16,
+          29
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lower",
+    "days": [
+      {
+        "name": "Lower",
+        "days": [
+          1,
+          4
+        ],
+        "exercises": [
+          35,
+          44,
+          36,
+          49
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Full Body",
+    "days": [
+      {
+        "name": "Full Body",
+        "days": [
+          0,
+          2,
+          4
+        ],
+        "exercises": [
+          35,
+          5,
+          16,
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Beginner 3-day",
+    "days": [
+      {
+        "name": "Foundation A",
+        "days": [
+          0
+        ],
+        "exercises": [
+          35,
+          6,
+          16,
+          51
+        ]
+      },
+      {
+        "name": "Foundation B",
+        "days": [
+          2
+        ],
+        "exercises": [
+          36,
+          10,
+          15,
+          42
+        ]
+      },
+      {
+        "name": "Foundation C",
+        "days": [
+          4
+        ],
+        "exercises": [
+          38,
+          3,
+          19,
+          54
+        ]
+      }
+    ]
+  },
+  {
+    "name": "PPL",
+    "days": [
+      {
+        "name": "Push",
+        "days": [
+          0
+        ],
+        "exercises": [
+          1,
+          9,
+          11,
+          29
+        ]
+      },
+      {
+        "name": "Pull",
+        "days": [
+          2
+        ],
+        "exercises": [
+          15,
+          16,
+          13,
+          25
+        ]
+      },
+      {
+        "name": "Legs",
+        "days": [
+          4
+        ],
+        "exercises": [
+          33,
+          44,
+          46,
+          48
+        ]
+      }
+    ]
+  }
+]
