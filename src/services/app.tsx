@@ -173,7 +173,8 @@ function useController() {
     return off;
   }, []);
   useEffect(() => {
-    void refresh();
+    // Start background synchronization after commit and cancel if the account changes.
+    const initial = setTimeout(() => void refresh(), 0);
     const timer = setInterval(() => void refresh(), 20000);
     const listener = AppState.addEventListener("change", (s) => {
       if (s === "active") {
@@ -182,6 +183,7 @@ function useController() {
       } else client?.auth.stopAutoRefresh();
     });
     return () => {
+      clearTimeout(initial);
       clearInterval(timer);
       listener.remove();
     };

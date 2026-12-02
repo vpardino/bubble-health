@@ -21,6 +21,8 @@ Finish validates every checked set, writes the immutable-at-finish session snaps
 
 The worker runs on foreground, reconnection, queued edits and a periodic check. One worker per repository drains operations in sequence. A paused record leaves unrelated records eligible to sync. Transient failures use exponentially increasing delays capped at five minutes, with manual retry after eight attempts. Authorization and validation failures pause immediately. The UI exposes conflicts, queued writes and retry controls.
 
+The first background sync is scheduled after the React commit. Cleanup cancels that scheduled start when the repository/account changes; the sync worker also checks the active owner before applying responses.
+
 The server serializes writes per authenticated owner. A receipt makes retries after a lost response safe. Server revisions detect competing edits. Each change gets a monotonic sequence within an owner’s serialized stream. The client reads at most 200 rows per page and commits each page and its pull cursor together. It skips dirty local rows until their pending writes reconcile with the cloud.
 
 ## Scope of verification
